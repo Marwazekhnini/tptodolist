@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+
+<head>
+
+ <meta charset="utf-8">
+
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+
+ <title>Todo list</title>
+
+ <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+ <main class="carte">
+
+ <h1>Ma todo list</h1>
+
+
+ <form id="formulaire" class="ajout">
+
+ <input id="saisie" type="text" placeholder="Nouvelle tâche" required>
+
+ <button>Ajouter</button>
+
+ </form>
+
+
+ <div class="filtres">
+
+ <button class="filtre" data-filtre="toutes">Toutes</button>
+
+ <button class="filtre" data-filtre="actives">Actives</button>
+
+ <button class="filtre" data-filtre="terminees">Terminées</button>
+
+ </div>
+
+
+ <ul id="liste" class="liste">
+
+ <li class="tache faite">
+
+ <input type="checkbox" checked>
+
+ <span>Réviser le HTML</span>
+
+ <button class="supprimer">✕</button>
+
+ </li>
+
+ <li class="tache">
+
+ <input type="checkbox">
+
+ <span>Faire le TP</span>
+
+ <button class="supprimer">✕</button>
+
+ </li>
+
+ </ul>
+
+ <p id="vide" class="vide" hidden>Aucune tâche.</p>
+
+
+ <footer class="pied">
+
+ <span id="compteur"></span>
+
+ <button id="effacer">Effacer les terminées</button>
+
+ </footer>
+
+ </main>
+
+
+ <script src="app.js"></script>
+
+</body>
+
+</html>
